@@ -1,0 +1,167 @@
+{
+  "nodes": {
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "nur",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1733312601,
+        "narHash": "sha256-4pDvzqnegAfRkPwO3wmwBhVi/Sye1mzps0zHWYnP88c=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "205b12d8b7cd4802fbcb8e8ef6a0f1408781a4f9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "general-configs": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784399556,
+        "narHash": "sha256-UiA2nHs5all/hkA0qdN1LwgmxlaRhO8En++Vwu+TzXI=",
+        "owner": "Grey-B",
+        "repo": "general-dotfiles",
+        "rev": "cd882f7cb5bd48d491fe03ee0be976de1a5c852b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Grey-B",
+        "ref": "main",
+        "repo": "general-dotfiles",
+        "type": "github"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795325060,
+        "narHash": "sha256-XYoMPsqRFZ6jOaYI1KAAu8fzqif4tkCX8mhEKrViDXQ=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "6480d7d8533b88c78cc6dcda395ab89cd546e450",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "release-26.05",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "hyprcap": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1789985385,
+        "narHash": "sha256-89UkRzskT73MPR2JQwsPF0QYUMJ2UqpMVmEzM7w2zfs=",
+        "owner": "alonso-herreros",
+        "repo": "hyprcap",
+        "rev": "4de3086a47fb8dc25b03cd168b4d28683c336ddf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "alonso-herreros",
+        "repo": "hyprcap",
+        "type": "github"
+      }
+    },
+    "hyprland-configs": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795640239,
+        "narHash": "sha256-EzsR/AKly0iUx9vVxGDQApKjOlOvnFBhQnQyqNY6T38=",
+        "owner": "Grey-B",
+        "repo": "rice-shower-hyprland-remake",
+        "rev": "67c3abc52072fa763fbfcd008b259906e2f18c61",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Grey-B",
+        "ref": "nixos",
+        "repo": "rice-shower-hyprland-remake",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795370043,
+        "narHash": "sha256-s/0jq8usZtLVOolYBwmyUmd3JsfAu7w3FU+a0dgMqSY=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nur": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795642155,
+        "narHash": "sha256-axWEoSPnbyU6VYsJQ4RkKoUQiHWltWv8A/jDX0GuF2U=",
+        "owner": "nix-community",
+        "repo": "NUR",
+        "rev": "4dae5088e38e4d68d66924b04996cac18c1402e4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "NUR",
+        "type": "github"
+      }
+    },
+    "quickshell-configs": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795644903,
+        "narHash": "sha256-dPa1drl/wn1+GBojjLiPtBLdfnHD4H+Zi1ZDJHyqpUQ=",
+        "owner": "Grey-B",
+        "repo": "tachyon-quickshell",
+        "rev": "a2d1a99db6434e2a8467399a1184808943e98c56",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Grey-B",
+        "ref": "dev",
+        "repo": "tachyon-quickshell",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "general-configs": "general-configs",
+        "home-manager": "home-manager",
+        "hyprcap": "hyprcap",
+        "hyprland-configs": "hyprland-configs",
+        "nixpkgs": "nixpkgs",
+        "nur": "nur",
+        "quickshell-configs": "quickshell-configs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
