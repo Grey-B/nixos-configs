@@ -62,7 +62,7 @@
   };
   hardware = {
       graphics.enable = true;
-      nvidia.open = true;
+      nvidia.open = false;
     };
 
   # Enable the KDE Plasma Desktop Environment.
