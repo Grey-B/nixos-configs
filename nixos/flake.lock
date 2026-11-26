@@ -21,23 +21,6 @@
         "type": "github"
       }
     },
-    "general-configs": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1784399556,
-        "narHash": "sha256-UiA2nHs5all/hkA0qdN1LwgmxlaRhO8En++Vwu+TzXI=",
-        "owner": "Grey-B",
-        "repo": "general-dotfiles",
-        "rev": "cd882f7cb5bd48d491fe03ee0be976de1a5c852b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Grey-B",
-        "ref": "main",
-        "repo": "general-dotfiles",
-        "type": "github"
-      }
-    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -76,23 +59,6 @@
       "original": {
         "owner": "alonso-herreros",
         "repo": "hyprcap",
-        "type": "github"
-      }
-    },
-    "hyprland-configs": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795640239,
-        "narHash": "sha256-EzsR/AKly0iUx9vVxGDQApKjOlOvnFBhQnQyqNY6T38=",
-        "owner": "Grey-B",
-        "repo": "rice-shower-hyprland-remake",
-        "rev": "67c3abc52072fa763fbfcd008b259906e2f18c61",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Grey-B",
-        "ref": "nixos",
-        "repo": "rice-shower-hyprland-remake",
         "type": "github"
       }
     },
@@ -150,33 +116,13 @@
         "type": "github"
       }
     },
-    "quickshell-configs": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795644903,
-        "narHash": "sha256-dPa1drl/wn1+GBojjLiPtBLdfnHD4H+Zi1ZDJHyqpUQ=",
-        "owner": "Grey-B",
-        "repo": "tachyon-quickshell",
-        "rev": "a2d1a99db6434e2a8467399a1184808943e98c56",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Grey-B",
-        "ref": "dev",
-        "repo": "tachyon-quickshell",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
-        "general-configs": "general-configs",
         "home-manager": "home-manager",
         "hyprcap": "hyprcap",
-        "hyprland-configs": "hyprland-configs",
         "nixos-configs": "nixos-configs",
         "nixpkgs": "nixpkgs",
-        "nur": "nur",
-        "quickshell-configs": "quickshell-configs"
+        "nur": "nur"
       }
     }
   },
