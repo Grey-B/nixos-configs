@@ -21,13 +21,13 @@
 	];
 
 	home.file = {
-		"Pictures/Wallpapers".source = "${inputs.general-configs}/Wallpapers";
-		".config/quickshell".source = "${inputs.quickshell-configs}";
-		".config/hypr".source = "${inputs.hyprland-configs}/hypr";
-		".config/rofi/type-4".source = "${inputs.hyprland-configs}/rofi/type-4";
-		".config/swaylock".source = "${inputs.hyprland-configs}/swaylock";
-		".config/fastfetch".source = "${inputs.hyprland-configs}/fastfetch";
-		".config/kitty".source = "${inputs.hyprland-configs}/kitty";
+		"Pictures/Wallpapers".source = "${inputs.nixos-configs}/wallpapers";
+		".config/quickshell".source = "${inputs.nixos-configs}/quickshell";
+		".config/hypr".source = "${inputs.nixos-configs}/hypr";
+		".config/rofi/type-4".source = "${inputs.nixos-configs}/rofi";
+		".config/swaylock".source = "${inputs.nixos-configs}/swaylock";
+		".config/fastfetch".source = "${inputs.nixos-configs}/fastfetch";
+      ".config/kitty".source = "${inputs.nixos-configs}/kitty";
 	};
 
 	services = {
