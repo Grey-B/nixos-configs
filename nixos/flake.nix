@@ -54,8 +54,9 @@
             programs.qylock = {
                 enable = true;
                 theme = "terraria";
-
-                terraria.backgroundMode = "random";
+                themeOptions = {
+                  terraria.backgroundMode = "random";
+                };
               };
           })
 			];
