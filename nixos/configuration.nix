@@ -116,6 +116,7 @@
 	fastfetch
 	wget
 	proton-vpn
+  vlc
    ];
 
    fonts.packages = with pkgs; [
