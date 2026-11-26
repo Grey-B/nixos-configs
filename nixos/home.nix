@@ -8,7 +8,7 @@
 	home.packages = with pkgs; [
 		awww
 		hyprsunset
-		hyprshot
+		hyprpicker
 		wl-clipboard
 		wl-clip-persist
 		cliphist
