@@ -18,19 +18,22 @@
 			url = "github:alonso-herreros/hyprcap";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
-		
+	  
+    qylock.url = "github:Darkkal44/qylock";
+
     nixos-configs = {
         url = "git+ssh://git@github-personal/Grey-B/nixos-configs?ref=main";
         flake = false;
       };
 	};
 
-	outputs = { self, nixpkgs, home-manager, nur, hyprcap, nixos-configs, ... }@inputs: {
+	outputs = { self, nixpkgs, home-manager, nur, hyprcap, qylock, nixos-configs, ... }@inputs: {
 		nixosConfigurations.grey-nixos = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			
 			modules = [
 				./configuration.nix
+
 				home-manager.nixosModules.home-manager {
 					nixpkgs.overlays = [ nur.overlays.default ];
 
@@ -42,6 +45,19 @@
 						backupFileExtension = "backup";
 					};
 				}
+
+        qylock.nixosModules.default
+        ({ pkgs, ... }: {
+            services.displayManager.sddm.enable = true;
+            services.displayManager.sddm.wayland.enable = true;
+
+            programs.qylock = {
+                enable = true;
+                theme = "terraria";
+
+                terraria.backgroundMode = "random";
+              };
+          })
 			];
 		};
 	};
