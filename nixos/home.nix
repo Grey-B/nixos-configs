@@ -16,6 +16,7 @@
 		rofi
 		quickshell
 		kitty
+    nautilus
 		kdePackages.qt5compat
 		inputs.hyprcap.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
