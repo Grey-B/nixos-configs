@@ -19,6 +19,11 @@
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
 		
+    nixos-configs = {
+        url = "git+ssh://git@github-personal/Grey-B/nixos-configs?ref=main";
+        flake = false;
+      };
+
 		general-configs = {
 			url = "github:Grey-B/general-dotfiles/main";
 			flake = false;
@@ -33,7 +38,7 @@
 		};
 	};
 
-	outputs = { self, nixpkgs, home-manager, nur, hyprcap, general-configs, quickshell-configs, hyprland-configs, ... }@inputs: {
+	outputs = { self, nixpkgs, home-manager, nur, hyprcap, nixos-configs, general-configs, quickshell-configs, hyprland-configs, ... }@inputs: {
 		nixosConfigurations.grey-nixos = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			

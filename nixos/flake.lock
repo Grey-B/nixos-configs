@@ -96,6 +96,23 @@
         "type": "github"
       }
     },
+    "nixos-configs": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795696394,
+        "narHash": "sha256-nOQSaW7Hgb/1Bb3xdysNzrXEmboONw1T1TbxoYTU7R0=",
+        "ref": "main",
+        "rev": "3bfea19d9bbefaae81a5d458e62cb34154ed6238",
+        "revCount": 4,
+        "type": "git",
+        "url": "ssh://git@github-personal/Grey-B/nixos-configs"
+      },
+      "original": {
+        "ref": "main",
+        "type": "git",
+        "url": "ssh://git@github-personal/Grey-B/nixos-configs"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1795370043,
@@ -156,6 +173,7 @@
         "home-manager": "home-manager",
         "hyprcap": "hyprcap",
         "hyprland-configs": "hyprland-configs",
+        "nixos-configs": "nixos-configs",
         "nixpkgs": "nixpkgs",
         "nur": "nur",
         "quickshell-configs": "quickshell-configs"
