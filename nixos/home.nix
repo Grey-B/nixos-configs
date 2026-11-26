@@ -35,11 +35,6 @@
 		wl-clip-persist.enable = true;
 		cliphist.enable = true;
 	};
-	
-	programs.hyprshot = {
-		enable = true;
-		saveLocation = "$HOME/Pictures/Screenshots";
-	};
 
 	programs.librewolf = {
 		enable = true;
@@ -47,6 +42,7 @@
 		settings = {
 			"privacy.clearOnShutdown_v2.cookiesAndStorage" = false;
 			"extensions.autoDisableScopes" = 0;
+      "sidebar.verticalTabs" = true;
 		};
 		profiles.default = {
 			extensions.packages = with pkgs.nur.repos.rycee.firefox-addons;
