@@ -6,6 +6,7 @@
 	home.stateVersion = "26.05";
 
 	home.packages = with pkgs; [
+    # Desktop
 		awww
 		hyprsunset
 		hyprpicker
@@ -17,6 +18,11 @@
 		quickshell
 		kitty
     nautilus
+    # CLI
+    cava
+    cbonsai
+    unimatrix
+    # Extra
 		kdePackages.qt5compat
 		inputs.hyprcap.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
