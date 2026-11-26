@@ -19,21 +19,13 @@
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
 		
-		general-configs = {
-			url = "github:Grey-B/general-dotfiles/main";
-			flake = false;
-		};
-		quickshell-configs = {
-			url = "github:Grey-B/tachyon-quickshell/dev";
-			flake = false;
-		};
-		hyprland-configs = {
-			url = "github:Grey-B/rice-shower-hyprland-remake/nixos";
-			flake = false;
-		};
+    nixos-configs = {
+        url = "git+ssh://git@github-personal/Grey-B/nixos-configs?ref=main";
+        flake = false;
+      };
 	};
 
-	outputs = { self, nixpkgs, home-manager, nur, hyprcap, general-configs, quickshell-configs, hyprland-configs, ... }@inputs: {
+	outputs = { self, nixpkgs, home-manager, nur, hyprcap, nixos-configs, ... }@inputs: {
 		nixosConfigurations.grey-nixos = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			
