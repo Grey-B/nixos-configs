@@ -38,7 +38,8 @@
 		".config/rofi/type-4/".source = "${inputs.nixos-configs}/rofi";
 		".config/swaylock/".source = "${inputs.nixos-configs}/swaylock";
 		".config/fastfetch/".source = "${inputs.nixos-configs}/fastfetch";
-    ".config/kitty/".source = "${inputs.nixos-configs}/kitty";
+    		".config/kitty/".source = "${inputs.nixos-configs}/kitty";
+		".config/nvim/".source = "${inputs.nixos-configs}/nvim";
 	};
 
 	services = {
@@ -138,8 +139,18 @@
 		viAlias = true;
 		vimAlias = true;
 		withPython3 = true;
-    extraPackages = with pkgs.vimPlugins; [
-      gruvbox
-    ];
+		
+		extraPackages = with pkgs; [
+			nixd
+			alejandra
+			pyright
+			black
+		];
+
+    		plugins = with pkgs.vimPlugins; [
+      			gruvbox
+      			telescope-nvim
+			LazyVim
+    		];
 	};
 }
