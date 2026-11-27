@@ -43,7 +43,10 @@
 		hyprsunset.enable = true;
 		wl-clip-persist.enable = true;
 		cliphist.enable = true;
-    mpd.enable = true;
+    mpd = {
+        enable = true;
+        settings.music_directory = "Music/"
+      };
 	};
   
   programs.rmpc = {
