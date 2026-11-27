@@ -107,7 +107,8 @@
     packages = with pkgs; [
     ];
   };
-
+	
+	programs.mangowc.enable = true;
 	programs.steam.enable = true;
 
   # Allow unfree packages

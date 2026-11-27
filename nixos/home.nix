@@ -10,7 +10,6 @@
 	home.packages = with pkgs; [
     # Desktop
 		awww
-		mangowc
 		wl-clipboard
 		wl-clip-persist
 		cliphist
