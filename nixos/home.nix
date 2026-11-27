@@ -45,7 +45,7 @@
 		cliphist.enable = true;
     mpd = {
         enable = true;
-        musicDirectory = "Music";
+        musicDirectory = "/home/grey/Music/";
       };
 	};
   
