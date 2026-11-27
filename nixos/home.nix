@@ -1,6 +1,8 @@
 { config, pkgs, inputs, lib, nur, lazyvim, ... }:
 
 {
+	imports = [ inputs.nixvim.homeModules.nixvim ];
+	
 	home.username = "grey";
 	home.homeDirectory = "/home/grey";
 	home.stateVersion = "26.05";
@@ -135,39 +137,26 @@
 	programs.neovim = {
 		enable = true;
 		defaultEditor = true;
+	};
+
+	programs.nixvim = {
+		enable = true;
+		colorscheme.gruvbox.enable = true;
 		viAlias = true;
 		vimAlias = true;
 		withPython3 = true;
-	      
-		initLua = ''
-		  require("config")
-		  require("plugins")
-		'';
-
-		extraPackages = with pkgs; [
-		  tree-sitter
-		  vscode-langservers-extracted
-		  nixd
-		  nixfmt
-		];
-
-    		plugins = with pkgs.vimPlugins; [
-		  gruvbox
-		  telescope-nvim
-		  nvim-treesitter.withAllGrammars
-		  nvim-treesitter-parsers.python
-		  nvim-treesitter-parsers.nix
-		  helm-ls-nvim
-		  live-preview-nvim
-		  neotest
-		  neotest-python
-		  nvim-dap
-		  nvim-dap-view
-		  nvim-dap-python
-		  plenary-nvim
-		  mini-icons
-		  gitsigns-nvim
-		  todo-comments-nvim
-    		];
+		
+		# Plugins
+		plugins = {
+			mini-icons.enable = true;
+			comfy-line-numbers.enable = true;
+			telescope.enable = true;
+			yanky.enable = true;
+			treesitter.enable = true;
+		};
+		lsp.servers = {
+			nixd.enable = true;
+			pyslp.enable = true;
+		};
 	};
 }
