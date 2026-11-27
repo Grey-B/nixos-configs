@@ -1,7 +1,7 @@
 { config, pkgs, inputs, lib, nur, lazyvim, ... }:
 
 {
-  imports = [ lazyvim.homeManagerModules.default ];
+  imports = [ inputs.lazyvim.homeManagerModules.default ];
 
 	home.username = "grey";
 	home.homeDirectory = "/home/grey";
@@ -143,9 +143,9 @@
       };
     };
 
-    treesitterParsers = with pkgs.tree-sitter-grammars; [
-      tree-sitter-nix
-      tree-sitter-python
+    treesitterParsers = with pkgs.vimPlugins.nvim-treesitter-parsers; [
+      nix
+      python
     ];
 
     extraPackages = with pkgs; [
