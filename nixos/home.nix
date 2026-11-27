@@ -23,6 +23,7 @@
     cbonsai
     unimatrix
     # Extra
+    obs-studio
 		kdePackages.qt5compat
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.freesmlauncher
 		inputs.hyprcap.packages.${pkgs.stdenv.hostPlatform.system}.default
