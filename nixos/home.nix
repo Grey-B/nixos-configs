@@ -45,7 +45,7 @@
 		cliphist.enable = true;
     mpd = {
         enable = true;
-        settings.music_directory = "Music/"
+        settings.music_directory = "Music";
       };
 	};
   
