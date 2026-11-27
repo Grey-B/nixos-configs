@@ -134,14 +134,9 @@
 		};
 	};
   
-	programs.neovim = {
-		enable = true;
-		defaultEditor = true;
-	};
-
 	programs.nixvim = {
 		enable = true;
-		colorscheme.gruvbox.enable = true;
+		colorschemes.gruvbox.enable = true;
 		viAlias = true;
 		vimAlias = true;
 		withPython3 = true;
@@ -153,6 +148,7 @@
 			telescope.enable = true;
 			yanky.enable = true;
 			treesitter.enable = true;
+			transparent.enable = true;
 		};
 		lsp.servers = {
 			nixd.enable = true;
