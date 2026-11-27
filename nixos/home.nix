@@ -43,7 +43,12 @@
 		hyprsunset.enable = true;
 		wl-clip-persist.enable = true;
 		cliphist.enable = true;
+    mpd.enable = true;
 	};
+  
+  programs.rmpc = {
+      enable = true;
+    };
 
 	programs.librewolf = {
 		enable = true;
