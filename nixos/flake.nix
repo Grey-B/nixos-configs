@@ -23,11 +23,6 @@
         inputs.nixpkgs.follows = "nixpkgs";
     };
 
-		hyprcap = {
-			url = "github:alonso-herreros/hyprcap";
-			inputs.nixpkgs.follows = "nixpkgs";
-		};
-	  
     qylock.url = "github:Darkkal44/qylock";
 
     nixos-configs = {
@@ -36,7 +31,7 @@
       };
 	};
 
-	outputs = { self, nixpkgs, home-manager, nur, freesmlauncher, hyprcap, qylock, nixos-configs, ... }@inputs: {
+	outputs = { self, nixpkgs, home-manager, nur, freesmlauncher, qylock, nixos-configs, ... }@inputs: {
 		nixosConfigurations.grey-nixos = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			

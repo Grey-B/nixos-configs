@@ -10,8 +10,7 @@
 	home.packages = with pkgs; [
     # Desktop
 		awww
-		hyprsunset
-		hyprpicker
+		mangowc
 		wl-clipboard
 		wl-clip-persist
 		cliphist
@@ -29,14 +28,12 @@
     obs-studio
 		kdePackages.qt5compat
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.freesmlauncher
-		inputs.hyprcap.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
 
 	home.file = {
 		"Pictures/Wallpapers/".source = "${inputs.nixos-configs}/wallpapers";
     "Music/".source = "${inputs.nixos-configs}/music";
 		".config/quickshell/".source = "${inputs.nixos-configs}/quickshell";
-		".config/hypr/".source = "${inputs.nixos-configs}/hypr";
 		".config/rofi/type-4/".source = "${inputs.nixos-configs}/rofi";
 		".config/swaylock/".source = "${inputs.nixos-configs}/swaylock";
 		".config/fastfetch/".source = "${inputs.nixos-configs}/fastfetch";

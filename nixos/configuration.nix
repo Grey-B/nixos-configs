@@ -108,10 +108,6 @@
     ];
   };
 
-	programs.hyprland = {
-		enable = true;
-		xwayland.enable = true;
-	};
 	programs.steam.enable = true;
 
   # Allow unfree packages
