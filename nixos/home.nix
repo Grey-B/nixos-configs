@@ -154,7 +154,6 @@
 			telescope.enable = true;
 			yanky.enable = true;
 			treesitter.enable = true;
-			transparent.enable = true;
 		};
 		lsp.servers = {
 			nixd.enable = true;
