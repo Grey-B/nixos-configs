@@ -17,6 +17,7 @@
 		rofi
 		quickshell
 		kitty
+		foot
     nautilus
     # CLI
     cava
