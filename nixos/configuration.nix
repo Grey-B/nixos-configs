@@ -125,6 +125,8 @@
 	proton-vpn
   vlc
   libreoffice
+  python315
+
   # For SDDM Qylock
   gst_all_1.gstreamer
   gst_all_1.gst-plugins-base
