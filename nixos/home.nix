@@ -32,7 +32,7 @@
 
 	home.file = {
 		"Pictures/Wallpapers".source = "${inputs.nixos-configs}/wallpapers";
-    "Music".source = "${inputs.nixos-configs}/music";
+    "Music/".source = "${inputs.nixos-configs}/music";
 		".config/quickshell".source = "${inputs.nixos-configs}/quickshell";
 		".config/hypr".source = "${inputs.nixos-configs}/hypr";
 		".config/rofi/type-4".source = "${inputs.nixos-configs}/rofi";
