@@ -58,10 +58,7 @@
 
             programs.qylock = {
                 enable = true;
-                theme = "terraria";
-                themeOptions = {
-                  terraria.backgroundMode = "random";
-                };
+                theme = "pixel-night-city";
               };
           })
 			];
