@@ -13,11 +13,16 @@
 			url = "github:nix-community/NUR";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
+
+    lazyvim = {
+        url = "github:pfassina/lazyvim-nix";
+        inputs.nixpkgs.follows = "nixpkgs";
+      };
     
     freesmlauncher = {
         url = "github:FreesmTeam/FreesmLauncher";
         inputs.nixpkgs.follows = "nixpkgs";
-      };
+    };
 
 		hyprcap = {
 			url = "github:alonso-herreros/hyprcap";
@@ -32,7 +37,7 @@
       };
 	};
 
-	outputs = { self, nixpkgs, home-manager, nur, freesmlauncher, hyprcap, qylock, nixos-configs, ... }@inputs: {
+	outputs = { self, nixpkgs, home-manager, nur, lazyvim, freesmlauncher, hyprcap, qylock, nixos-configs, ... }@inputs: {
 		nixosConfigurations.grey-nixos = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			

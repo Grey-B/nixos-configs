@@ -55,6 +55,24 @@
         "type": "github"
       }
     },
+    "flake-utils_2": {
+      "inputs": {
+        "systems": "systems_2"
+      },
+      "locked": {
+        "lastModified": 1731533236,
+        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
     "freesmlauncher": {
       "inputs": {
         "libnbtplusplus": "libnbtplusplus",
@@ -115,6 +133,27 @@
       "original": {
         "owner": "alonso-herreros",
         "repo": "hyprcap",
+        "type": "github"
+      }
+    },
+    "lazyvim": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795293735,
+        "narHash": "sha256-3xjrZJaP69pDDBUDSoVWdAFrPha6Uy1bYbeGNUrG6zc=",
+        "owner": "pfassina",
+        "repo": "lazyvim-nix",
+        "rev": "ed0d26a10f37ced3e750c248f670567ea6fbda3f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pfassina",
+        "repo": "lazyvim-nix",
         "type": "github"
       }
     },
@@ -206,11 +245,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795789544,
-        "narHash": "sha256-+7hJw3bq+dsNnMrP00d28C8q7fYlLPt7yyVE/hn95WQ=",
+        "lastModified": 1795790013,
+        "narHash": "sha256-JywKHFRPboIm2BCgBl7TqlujDf2FG89Uk3yCdD7NwhM=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "dc3bf63bf358546eb1432b6c32ff2f22dd9efcf1",
+        "rev": "083ec93754364a55bd3ccbbbe03095da2a04020b",
         "type": "github"
       },
       "original": {
@@ -222,7 +261,7 @@
     "qylock": {
       "inputs": {
         "flake-compat": "flake-compat",
-        "flake-utils": "flake-utils",
+        "flake-utils": "flake-utils_2",
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
@@ -244,6 +283,7 @@
         "freesmlauncher": "freesmlauncher",
         "home-manager": "home-manager",
         "hyprcap": "hyprcap",
+        "lazyvim": "lazyvim",
         "nixos-configs": "nixos-configs",
         "nixpkgs": "nixpkgs",
         "nur": "nur",
@@ -251,6 +291,21 @@
       }
     },
     "systems": {
+      "locked": {
+        "lastModified": 1681028828,
+        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_2": {
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
