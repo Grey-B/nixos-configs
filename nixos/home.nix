@@ -22,6 +22,7 @@
     cava
     cbonsai
     unimatrix
+    mpc
     # Extra
     obs-studio
 		kdePackages.qt5compat
