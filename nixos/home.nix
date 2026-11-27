@@ -119,7 +119,7 @@
 
 	programs.starship = {
 		enable = true;
-		enbaleFishIntegration = true;
+		enableFishIntegration = true;
 	};
 
 	programs.hyfetch = {
