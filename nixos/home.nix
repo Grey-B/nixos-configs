@@ -1,8 +1,6 @@
 { config, pkgs, inputs, lib, nur, lazyvim, ... }:
 
 {
-  imports = [ inputs.lazyvim.homeManagerModules.default ];
-
 	home.username = "grey";
 	home.homeDirectory = "/home/grey";
 	home.stateVersion = "26.05";
@@ -129,45 +127,6 @@
 		};
 	};
   
-  programs.lazyvim = {
-    enable = true;
-      
-    extras = {
-      lang = {
-        nix.enable = true;
-        python = {
-          enable = true;
-          installDependencies = true;
-          installRuntimeDependencies = true;
-        };
-      };
-    };
-
-    treesitterParsers = with pkgs.vimPlugins.nvim-treesitter-parsers; [
-      nix
-      python
-    ];
-
-    extraPackages = with pkgs; [
-      # LSP
-      nixd
-      pyright
-      
-      # Formatters
-      alejandra
-      black
-    ];
-
-    plugins = {
-      colorscheme = '' return {
-        "folke/tokyonight",
-        opts = {
-          transparent = true,
-        },
-      
-    };
-  };
-
 	programs.neovim = {
 		enable = true;
 		defaultEditor = true;
