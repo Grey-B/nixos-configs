@@ -136,13 +136,19 @@
   
 	programs.nixvim = {
 		enable = true;
-		colorschemes.gruvbox.enable = true;
+		colorschemes.gruvbox-baby = {
+			enable = true;
+			settings = {
+				transparent_mode = 1;
+			};
+		};
 		viAlias = true;
 		vimAlias = true;
 		withPython3 = true;
 		
 		# Plugins
 		plugins = {
+			lsp.enable = true;
 			mini-icons.enable = true;
 			comfy-line-numbers.enable = true;
 			telescope.enable = true;
@@ -154,5 +160,12 @@
 			nixd.enable = true;
 			pyslp.enable = true;
 		};
+
+		# Extra
+		extraPackages = with pkgs; [
+			luaPackages.tree-sitter-cli
+			ripgrep
+			fd
+		];
 	};
 }
