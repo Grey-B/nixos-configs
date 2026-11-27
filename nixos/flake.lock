@@ -152,11 +152,11 @@
     "nixos-configs": {
       "flake": false,
       "locked": {
-        "lastModified": 1795799313,
-        "narHash": "sha256-dYSW7sTDb31L8qE7ulMjDGHTbD512q6Q96bea1HPW1o=",
+        "lastModified": 1795799502,
+        "narHash": "sha256-jbA6+5bYHXr3lqT/SrtvZ5huSfU3mTUUBQ9fQWJW6A4=",
         "ref": "main",
-        "rev": "27137ae52e4533fe49f51704619b26d1df85e8c7",
-        "revCount": 40,
+        "rev": "b8eeb47100a4b767e5aca56f3bc4794243d3ba2f",
+        "revCount": 41,
         "type": "git",
         "url": "ssh://git@github-personal/Grey-B/nixos-configs"
       },

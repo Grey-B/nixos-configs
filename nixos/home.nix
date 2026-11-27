@@ -39,7 +39,6 @@
 		".config/swaylock/".source = "${inputs.nixos-configs}/swaylock";
 		".config/fastfetch/".source = "${inputs.nixos-configs}/fastfetch";
     		".config/kitty/".source = "${inputs.nixos-configs}/kitty";
-		".config/nvim/".source = "${inputs.nixos-configs}/nvim";
 	};
 
 	services = {
@@ -139,18 +138,38 @@
 		viAlias = true;
 		vimAlias = true;
 		withPython3 = true;
-		
+	      
+		initLua = ''
+		  require("config")
+		  require("plugins")
+		'';
+
 		extraPackages = with pkgs; [
-			nixd
-			alejandra
-			pyright
-			black
+		  tree-sitter
+		  vscode-langservers-extracted
+		  nixd
+		  nixfmt
 		];
 
     		plugins = with pkgs.vimPlugins; [
-      			gruvbox
-      			telescope-nvim
-			LazyVim
+		  gruvbox
+		  telescope-nvim
+		  nvim-treesitter.withAllGrammars
+		  nvim-treesitter-parsers = {
+		    python
+		    nix
+		  }	
+		  helm-ls-nvim
+		  live-preview-nvim
+		  neotest
+		  neotest-python
+		  nvim-dap
+		  nvim-dap-view
+		  nvim-dap-python
+		  plenary-nvim
+		  mini-icons
+		  gitsigns-nvim
+		  todo-comments-nvim
     		];
 	};
 }
