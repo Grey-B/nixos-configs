@@ -1,4 +1,4 @@
-{ config, pkgs, inputs, lib, nur, hyprcap, ... }:
+{ config, pkgs, inputs, lib, nur, ... }:
 
 {
 	home.username = "grey";
@@ -24,6 +24,7 @@
     unimatrix
     # Extra
 		kdePackages.qt5compat
+    inputs.freesmlauncher.packages.${system}.freesmlauncher
 		inputs.hyprcap.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
 
