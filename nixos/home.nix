@@ -8,6 +8,7 @@
 	home.stateVersion = "26.05";
 
 	home.packages = with pkgs; [
+    discord
     # Desktop
 		awww
 		wl-clipboard
@@ -17,7 +18,6 @@
 		rofi
 		quickshell
 		kitty
-		foot
     nautilus
     # CLI
     cava
