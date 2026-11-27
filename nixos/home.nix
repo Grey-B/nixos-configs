@@ -31,12 +31,13 @@
 
 	home.file = {
 		"Pictures/Wallpapers".source = "${inputs.nixos-configs}/wallpapers";
+    "Music".source = "${inputs.nixos-configs}/music";
 		".config/quickshell".source = "${inputs.nixos-configs}/quickshell";
 		".config/hypr".source = "${inputs.nixos-configs}/hypr";
 		".config/rofi/type-4".source = "${inputs.nixos-configs}/rofi";
 		".config/swaylock".source = "${inputs.nixos-configs}/swaylock";
 		".config/fastfetch".source = "${inputs.nixos-configs}/fastfetch";
-      ".config/kitty".source = "${inputs.nixos-configs}/kitty";
+    ".config/kitty".source = "${inputs.nixos-configs}/kitty";
 	};
 
 	services = {
