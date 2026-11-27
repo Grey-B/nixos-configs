@@ -24,7 +24,7 @@
     unimatrix
     # Extra
 		kdePackages.qt5compat
-    inputs.freesmlauncher.packages.${system}.freesmlauncher
+    inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.freesmlauncher
 		inputs.hyprcap.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
 
