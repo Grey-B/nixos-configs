@@ -62,7 +62,13 @@
   };
   hardware = {
       graphics.enable = true;
-      nvidia.open = false;
+      nvidia = {
+        modesetting.enable = true;
+        powerManagement.enable = false;
+        open = false;
+        nvidiaSettings = true;
+        package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
+      };
     };
 
   # Enable the KDE Plasma Desktop Environment.
