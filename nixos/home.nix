@@ -155,10 +155,8 @@
 		  gruvbox
 		  telescope-nvim
 		  nvim-treesitter.withAllGrammars
-		  nvim-treesitter-parsers = {
-		    python
-		    nix
-		  }	
+		  nvim-treesitter-parsers.python
+		  nvim-treesitter-parsers.nix
 		  helm-ls-nvim
 		  live-preview-nvim
 		  neotest

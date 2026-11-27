@@ -6,7 +6,6 @@
     "type": "auto",
     "height": 10,
     "padding": {
-      "top": 4,
       "left": 2,
       "right": 2
     }
@@ -19,44 +18,44 @@
     {
       "type": "custom",
       "key": "╭────────────╮",
-      "keyColor": "blue"
+      "keyColor": "yellow"
     },
     {
       "key": "│  user    {#34} │",
       "type": "title",
       "format": "{host-name}",
-      "keyColor": "blue"
+      "keyColor": "yellow"
     },
     {
       "type": "custom",
       "key": "├────────────┤",
-      "keyColor": "blue"
+      "keyColor": "yellow"
     },
     {
       "type": "os",
       "key": "│ {icon} OS      {#keys}{#34} │",
       "format": "{#38}{name} {#keys} {#34}",
-      "keyColor": "blue"
+      "keyColor": "yellow"
     },
     {
       "type": "kernel",
       "key": "│  Kernel  {#keys}{#34} │",
-      "keyColor": "blue"
+      "keyColor": "yellow"
     },
     {
       "type": "de",
       "key": "│  DE      {#keys}{#34} │",
-      "keyColor": "blue"
+      "keyColor": "yellow"
     },
     {
       "type": "wm",
       "key": "│  WM      {#keys}{#34} │",
-      "keyColor": "blue"
+      "keyColor": "yellow"
     },
     {
       "type": "packages",
       "key": "│ 󰏗 Packages{#keys}{#34} │",
-      "keyColor": "blue",
+      "keyColor": "yellow",
       "disabled": [
         "apk"
       ],
@@ -65,51 +64,60 @@
     {
       "type": "custom",
       "key": "╰────────────╯",
-      "keyColor": "blue"
+      "keyColor": "yellow"
     },
     // Previously... there was a break here, but I removed it
     // so that the system info modules
     // can be grouped together in a box.
     {
       "type": "custom",
-      "key": "╭────────────╮"
+      "key": "╭────────────╮",
+      "keyColor": "magenta"
     },
     {
       "type": "memory",
       "key": "│  Memory  {#keys} │",
-      "format": "{#38}{used} / {total}{#keys} "
+      "format": "{#38}{used} / {total}{#keys} ",
+      "keyColor": "magenta"
     },
     {
       "type": "disk",
       "key": "│  Disk    {#keys} │",
-      "format": "{#38}{size-used} / {size-total}{#keys} "
+      "format": "{#38}{size-used} / {size-total}{#keys} ",
+      "keyColor": "magenta"
     },
     {
       "type": "swap",
       "key": "│  Swap    {#keys} │",
-      "format": "{#38}{used} / {total}{#keys}"
+      "format": "{#38}{used} / {total}{#keys}",
+      "keyColor": "magenta"
     },
     {
       "type": "cpu",
       "key": "│  CPU     {#keys} │",
-      "format": "{#38}{name} ({cores-logical}){#keys}"
+      "format": "{#38}{name} ({cores-logical}){#keys}",
+      "keyColor": "magenta"
     },
     {
       "type": "gpu",
       "key": "│  GPU     {#keys} │",
-      "format": "{#38}{vendor} {name} ({type}){#keys}"
+      "format": "{#38}{vendor} {name} ({type}){#keys}",
+      "keyColor": "magenta"
     },
     {
       "type": "host",
-      "key": "│ 󰌢 Chassis  {#keys}│"
+      "key": "│ 󰌢 Chassis  {#keys}│",
+      "keyColor": "magenta"
     },
     {
       "type": "battery",
-      "key": "│  Battery {#keys} │"
+      "key": "│  Battery {#keys} │",
+      "keyColor": "magenta"
     },
     {
       "type": "custom",
       "key": "╰────────────╯",
+      "keyColor": "magenta"
     },
     {
       "type": "colors",
