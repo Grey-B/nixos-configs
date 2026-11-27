@@ -160,11 +160,11 @@
 
     plugins = {
       colorscheme = '' return {
-        "luisiacc/gruvbox-baby",
+        "folke/tokyonight",
         opts = {
-          transparent_mode = true,
+          transparent = true,
         },
-      } '';
+      
     };
   };
 
@@ -172,5 +172,8 @@
 		enable = true;
 		defaultEditor = true;
 		vimAlias = true;
+    extraPackages = with pkgs.vimPlugins; [
+      gruvbox
+    ];
 	};
 }
