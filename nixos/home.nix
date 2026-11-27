@@ -116,6 +116,11 @@
 		shellInit = "hyfetch";
 	};
 
+	programs.starship = {
+		enable = true;
+		enbaleFishIntegration = true;
+	};
+
 	programs.hyfetch = {
 		enable = true;
 		settings = {
@@ -130,7 +135,9 @@
 	programs.neovim = {
 		enable = true;
 		defaultEditor = true;
+		viAlias = true;
 		vimAlias = true;
+		withPython3 = true;
     extraPackages = with pkgs.vimPlugins; [
       gruvbox
     ];
