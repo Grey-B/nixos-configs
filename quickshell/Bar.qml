@@ -159,7 +159,7 @@ Scope {
                         implicitWidth: 24 + (model.isActive ? 8 : 0)
                         implicitHeight: Fonts.fontSize
                         radius: 12
-                        color: model.isActive ? Colors.textAccent : Colors.textPrimary)
+                        color: model.isActive ? Colors.textAccent : Colors.textPrimary
                         MouseArea {
                             anchors.fill: parent
 			    onClicked: niri.focusWorkspaceById(model.id)
