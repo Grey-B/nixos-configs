@@ -215,11 +215,11 @@
     "nixos-configs": {
       "flake": false,
       "locked": {
-        "lastModified": 1795871908,
-        "narHash": "sha256-hDi7Lw9fbTEcnqJwh7e20kBdCHxNTcSNdATlCfBIWg8=",
+        "lastModified": 1795873392,
+        "narHash": "sha256-5gLxoTgygdSRpgf5PsUmAuUEN8tbDjYLpnGfaGg8FR8=",
         "ref": "main",
-        "rev": "4ae233f1672e776b3ee55b5bcfdf4caff299dfec",
-        "revCount": 61,
+        "rev": "93d38935868c6cf0c0bf3dbcdad2441a83bcf0d4",
+        "revCount": 63,
         "type": "git",
         "url": "ssh://git@github-personal/Grey-B/nixos-configs"
       },
@@ -321,11 +321,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795871745,
-        "narHash": "sha256-2Rb6/VfQaCJY+Gf6Jbe0WvABfjDf4li7qm1Cjeqoc6E=",
+        "lastModified": 1795873035,
+        "narHash": "sha256-QZ5W+E4WXDFMvGiwrcFU15qGZLpaK5ekAiStkGuczvo=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "116e01edcc05fc4a9c2a57cd295da2e948ad7a30",
+        "rev": "008813b29bb0a72d232cc5bb52774ad1fcaef704",
         "type": "github"
       },
       "original": {
