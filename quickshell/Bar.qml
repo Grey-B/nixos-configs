@@ -31,7 +31,7 @@ Scope {
 
 		onConnected: console.info("Connected to Niri")
 		onErrorOccurred: function(error){
-			console.error("Niri error: " error)
+			console.error("Niri error: ", error)
 		}
 	}
         
