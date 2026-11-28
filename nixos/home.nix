@@ -25,6 +25,7 @@
     cbonsai
     unimatrix
     mpc
+    astroterm
     # Extra
     audacity
     obs-studio
