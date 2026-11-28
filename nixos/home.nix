@@ -26,6 +26,7 @@
     unimatrix
     mpc
     # Extra
+    audacity
     obs-studio
     kdePackages.qt5compat
     # Minecraft
