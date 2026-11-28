@@ -17,6 +17,7 @@
 		swaylock
 		rofi
 		quickshell
+		inputs.qml-niri.packages.${pkgs.stdent.hostPlatform.system}.qml-niri
 		kitty
     nautilus
     # CLI

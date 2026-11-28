@@ -13,8 +13,8 @@
 			url = "github:nix-community/NUR";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
-	mangowm = {
-		url = "github:mangowm/mango";
+	qml-niri = {
+		url = "github:imiric/qml-niri/main";
 		inputs.nixpkgs.follows = "nixpkgs";
 	};
 	
@@ -35,15 +35,13 @@
       };
 	};
 
-	outputs = { self, nixpkgs, home-manager, nur, mangowm, freesmlauncher, qylock, nixos-configs, ... }@inputs: {
+	outputs = { self, nixpkgs, home-manager, nur, qml-niri, freesmlauncher, qylock, nixos-configs, ... }@inputs: {
 		nixosConfigurations.grey-nixos = nixpkgs.lib.nixosSystem {
 			system = "x86_64-linux";
 			
 			modules = [
 				./configuration.nix
 				
-				mangowm.nixosModules.mango
-
 				home-manager.nixosModules.home-manager {
 					nixpkgs.overlays = [ nur.overlays.default ];
 

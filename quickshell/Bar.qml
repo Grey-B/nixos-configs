@@ -2,12 +2,12 @@ import Quickshell
 import QtQuick
 import QtQuick.Shapes
 import QtQuick.Layouts
-import Quickshell.Hyprland
 import Quickshell.Widgets
 import Quickshell.Services.SystemTray
 import Quickshell.Services.Pipewire
 import Quickshell.Services.Mpris
 import Quickshell.Io
+import Niri
 
 Scope {
     id: root
@@ -23,7 +23,17 @@ Scope {
         if (p.playbackState === MprisPlaybackState.Playing) return p;
         }
         return players[0];
-    }
+	}
+
+	Niri {
+		id: niri
+		Component.onCompleted: connect()
+
+		onConnected: console.info("Connected to Niri")
+		onErrorOccurred: function(error){
+			console.error("Niri error: " error)
+		}
+	}
         
     Variants {
         model: Quickshell.screens
@@ -144,17 +154,15 @@ Scope {
 
                 // Workspaces
                 Repeater {
-                    model: 8
+                    model: niri.workspaces
                     Rectangle {
-                        implicitWidth: 24 + (isActive ? 8 : 0)
+                        implicitWidth: 24 + (model.isActive ? 8 : 0)
                         implicitHeight: Fonts.fontSize
                         radius: 12
-                        property var ws: Hyprland.workspaces.values.find(w => w.id === index + 1)
-                        property bool isActive: Hyprland.focusedWorkspace?.id === (index + 1)
-                        color: isActive ? Colors.textAccent : (ws ? Colors.textPrimary : Colors.textError)
+                        color: model.isActive ? Colors.textAccent : Colors.textPrimary)
                         MouseArea {
                             anchors.fill: parent
-                            onClicked: Hyprland.dispatch("workspace " + (index + 1))
+			    onClicked: niri.focusWorkspaceById(model.id)
                         }
                     }
                 }
