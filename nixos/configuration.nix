@@ -108,7 +108,6 @@
     ];
   };
 
-	programs.mango.enable = true;
 	programs.steam.enable = true;
 
   # Allow unfree packages
@@ -126,6 +125,7 @@
   vlc
   libreoffice
   python315
+  niri
 
   # For SDDM Qylock
   gst_all_1.gstreamer

@@ -119,7 +119,7 @@
 	programs.starship = {
 		enable = true;
 		enableFishIntegration = true;
-		presets = [ "gruvbox-rainbow" ];
+		presets = [ "catppuccin-powerline" ];
 	};
 
 	programs.hyfetch = {
