@@ -38,6 +38,7 @@
 		".config/swaylock/".source = "${inputs.nixos-configs}/swaylock";
 		".config/fastfetch/".source = "${inputs.nixos-configs}/fastfetch";
     		".config/kitty/".source = "${inputs.nixos-configs}/kitty";
+    		".config/mango/".source = "${inputs.nixos-configs}/mango";
 	};
 
 	services = {
@@ -118,6 +119,7 @@
 	programs.starship = {
 		enable = true;
 		enableFishIntegration = true;
+		presets = [ "gruvbox-rainbow" ];
 	};
 
 	programs.hyfetch = {
