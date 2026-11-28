@@ -109,6 +109,10 @@
   };
 
 	programs.steam.enable = true;
+	programs.niri  = {
+		enable = true;
+		useNautilus = true;
+	};
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
@@ -125,7 +129,6 @@
   vlc
   libreoffice
   python315
-  niri
 
   # For SDDM Qylock
   gst_all_1.gstreamer
