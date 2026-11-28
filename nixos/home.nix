@@ -27,7 +27,9 @@
     mpc
     # Extra
     obs-studio
-		kdePackages.qt5compat
+    kdePackages.qt5compat
+    # Minecraft
+    openjdk25
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.freesmlauncher
 	];
 
