@@ -109,6 +109,7 @@
   };
 
 	programs.steam.enable = true;
+	programs.xwayland.enable = true;
 	programs.niri  = {
 		enable = true;
 		useNautilus = true;
@@ -129,6 +130,7 @@
   vlc
   libreoffice
   python315
+  xwayland-satellite
 
   # For SDDM Qylock
   gst_all_1.gstreamer
