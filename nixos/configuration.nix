@@ -62,7 +62,7 @@
   };
   hardware = {
       graphics.enable = true;
-      graphics.enable32bit = true;
+      graphics.enable32Bit = true;
       nvidia = {
         modesetting.enable = true;
         powerManagement.enable = false;
