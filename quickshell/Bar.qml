@@ -147,7 +147,8 @@ Scope {
                 }
 
                 RowLayout {
-                anchors.left: parent.left
+		anchors.left: parent.left
+		anchors.verticalCenter: parent.verticalCenter
                 anchors.leftMargin: 32
                 anchors.rightMargin: 32
                 spacing: 8
