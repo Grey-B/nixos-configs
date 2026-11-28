@@ -38,7 +38,7 @@
 		".config/swaylock/".source = "${inputs.nixos-configs}/swaylock";
 		".config/fastfetch/".source = "${inputs.nixos-configs}/fastfetch";
     		".config/kitty/".source = "${inputs.nixos-configs}/kitty";
-    		".config/mango/".source = "${inputs.nixos-configs}/mango";
+    		".config/niri/".source = "${inputs.nixos-configs}/niri";
 	};
 
 	services = {
