@@ -29,7 +29,6 @@
     # Extra
     audacity
     obs-studio
-    davinci-resolve
     kdePackages.qt5compat
     # Minecraft
     openjdk25
