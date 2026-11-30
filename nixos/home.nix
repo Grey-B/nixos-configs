@@ -60,7 +60,6 @@
       ollama = {
 	enable = true;
 	package = pkgs.ollama-cpu;
-	loadModels = [ "qwen3.5:2b" ];
       };
 	};
   
@@ -162,6 +161,7 @@
 		plugins = {
 			lsp.enable = true;
 			mini-icons.enable = true;
+			web-devicons.enable = true;
 			comfy-line-numbers.enable = true;
 			telescope.enable = true;
 			yanky.enable = true;
