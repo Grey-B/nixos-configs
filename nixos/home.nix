@@ -29,6 +29,7 @@
     # Extra
     audacity
     obs-studio
+    openai-whisper
     kdePackages.qt5compat
     # Minecraft
     openjdk25
