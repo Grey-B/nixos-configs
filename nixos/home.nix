@@ -56,6 +56,12 @@
         enable = true;
         musicDirectory = "/home/grey/Music/";
       };
+
+      ollama = {
+	enable = true;
+	package = pkgs.ollama-cpu;
+	loadModels = [ "qwen3.5:2b" ];
+      };
 	};
   
   programs.rmpc = {
