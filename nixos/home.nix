@@ -27,6 +27,7 @@
     mpc
     astroterm
     # Extra
+    obsidian
     audacity
     obs-studio
     openai-whisper
@@ -55,11 +56,6 @@
     mpd = {
         enable = true;
         musicDirectory = "/home/grey/Music/";
-      };
-
-      ollama = {
-	enable = true;
-	package = pkgs.ollama-cpu;
       };
 	};
   
